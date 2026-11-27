@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 ## 💫 About Me<br><br>- 🎓 B.Tech CSE (Artificial Intelligence & Data Science) student at Parul University.<br>- 💻 Aspiring Software Developer & Full-Stack Developer.<br>- 🚀 Passionate about building scalable, AI-powered and user-centric web applications.<br>- 🧠 Strong foundation in Data Structures, Algorithms and Problem-Solving.<br>- 🏆 Solved 1000+ coding problems across LeetCode and GeeksforGeeks.<br>- 🛠️ Skilled in Java, Python, C++, React.js, Node.js, MongoDB and MySQL.<br>- 🌱 Continuously exploring Artificial Intelligence, System Design and Cloud Computing.<br>- 🤝 Open to internships, collaborations and exciting development opportunities.<br>- ⚡ Turning ideas into code and challenges into solutions.
 
 
